@@ -225,7 +225,7 @@ function ServicesPage() {
                 </Link>
 
                 <Link
-                  to="/calculator"
+                  to="/contact"
                   className="rounded-full border border-slate-300 bg-white/95 px-7 sm:px-8 py-3.5 text-xs sm:text-sm font-black uppercase tracking-[0.14em] text-[#0B1930] shadow-sm backdrop-blur transition-all duration-300 hover:border-[#1E3A8A] hover:text-[#1E3A8A] hover:bg-slate-50 hover:-translate-y-0.5 inline-flex items-center gap-2.5"
                 >
                   <span>Cost Calculator</span>
@@ -593,7 +593,7 @@ function ServicesPage() {
                 </Link>
 
                 <Link
-                  to="/calculator"
+                  to="/contact"
                   className="rounded-full border border-slate-300 bg-white px-8 py-4 text-xs sm:text-sm font-black uppercase tracking-[0.14em] text-[#0B1930] shadow-sm transition-all duration-300 hover:border-[#1E3A8A] hover:text-[#1E3A8A] hover:bg-slate-50 hover:-translate-y-0.5 active:scale-[0.98] inline-flex items-center gap-2.5"
                 >
                   <span>Calculate Potential Savings</span>

@@ -134,7 +134,7 @@ function CorporateOfficePage() {
               {/* Action Buttons */}
               <div className="mt-7 sm:mt-8 flex flex-wrap items-center gap-4">
                 <Link
-                  to="/calculator"
+                  to="/contact"
                   className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#D9232A] px-6 py-3.5 text-sm font-bold text-white shadow-lg shadow-red-500/25 transition-all hover:bg-[#b81d23] hover:shadow-xl"
                 >
                   Generate Quick RFQ <ArrowRight className="h-4 w-4" />
@@ -399,7 +399,7 @@ function CorporateOfficePage() {
           {/* Bottom Action */}
           <div className="mt-12 flex justify-start">
             <Link
-              to="/calculator"
+              to="/contact"
               className="arrow-move inline-flex items-center gap-2 rounded-full border border-slate-300 bg-white px-7 py-3 text-xs sm:text-sm font-bold text-slate-800 shadow-sm transition-all hover:border-[#D9232A] hover:text-[#D9232A] hover:shadow-md"
             >
               Generate Quick RFQ <span className="arrow">→</span>

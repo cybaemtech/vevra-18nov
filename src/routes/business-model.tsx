@@ -329,7 +329,7 @@ function BusinessModelPage() {
               {/* 2 CTA Buttons */}
               <div className="mt-7 sm:mt-8 flex flex-wrap items-center gap-4">
                 <Link
-                  to="/calculator"
+                  to="/contact"
                   className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#D9232A] px-6 py-3.5 text-sm font-bold text-white shadow-lg shadow-red-500/25 transition-all hover:bg-[#b81d23] hover:shadow-xl"
                 >
                   Generate Quick RFQ <ArrowRight className="h-4 w-4" />
@@ -608,7 +608,7 @@ function BusinessModelPage() {
               {/* Bottom Action & Image Preview */}
               <div className="mt-8 pt-6 border-t border-slate-200/80 flex flex-col sm:flex-row sm:items-center justify-between gap-6">
                 <Link
-                  to="/calculator"
+                  to="/contact"
                   className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#D9232A] px-6 py-3.5 text-xs sm:text-sm font-bold text-white shadow-lg shadow-red-500/25 transition-all hover:bg-[#b81d23]"
                 >
                   Discuss this model <ArrowRight className="h-4 w-4" />
@@ -850,7 +850,7 @@ function BusinessModelPage() {
             {/* Right Buttons: Moved directly to the right corner */}
             <div className="relative z-10 flex flex-wrap items-center justify-start lg:justify-end gap-4 lg:ml-auto shrink-0">
               <Link
-                to="/calculator"
+                to="/contact"
                 className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#D9232A] px-6 py-3.5 text-sm font-bold text-white shadow-lg shadow-red-500/20 transition-all hover:bg-[#b81d23] hover:shadow-xl"
               >
                 Generate Quick RFQ <ArrowRight className="h-4 w-4" />

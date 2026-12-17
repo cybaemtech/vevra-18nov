@@ -136,7 +136,7 @@ function HomePage() {
 
               <div className="flex flex-wrap items-center gap-3.5 shrink-0">
                 <Link
-                  to="/calculator"
+                  to="/contact"
                   className="rounded-full bg-[#D9232A] px-8 py-4 text-xs sm:text-sm font-black uppercase tracking-[0.14em] text-white shadow-xl shadow-[#D9232A]/25 transition-all duration-300 hover:bg-[#b81d23] hover:shadow-2xl hover:scale-105 inline-flex items-center gap-2"
                 >
                   <span>Generate My RFQ</span>

@@ -269,7 +269,7 @@ function ProductsPage() {
                 <ArrowRight className="h-4 w-4" />
               </Link>
               <Link
-                to="/calculator"
+                to="/contact"
                 className="rounded-full border border-white/20 bg-white/10 px-8 py-4 text-xs sm:text-sm font-black uppercase tracking-[0.14em] text-white backdrop-blur-sm transition-all duration-300 hover:bg-white hover:text-brand-blue-dark hover:scale-105 inline-flex items-center gap-2"
               >
                 <span>Calculate Savings</span>

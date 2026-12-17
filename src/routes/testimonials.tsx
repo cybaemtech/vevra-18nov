@@ -190,7 +190,7 @@ function TestimonialsPage() {
               {/* 2 CTA Buttons */}
               <div className="mt-7 sm:mt-8 flex flex-wrap items-center gap-4">
                 <Link
-                  to="/calculator"
+                  to="/contact"
                   className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#D9232A] px-6 py-3.5 text-sm font-bold text-white shadow-lg shadow-red-500/25 transition-all hover:bg-[#b81d23] hover:shadow-xl"
                 >
                   Generate Quick RFQ <ArrowRight className="h-4 w-4" />
@@ -603,7 +603,7 @@ function TestimonialsPage() {
 
               <div className="mt-7">
                 <Link
-                  to="/calculator"
+                  to="/contact"
                   className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#D9232A] px-6 py-3.5 text-sm font-bold text-white shadow-lg shadow-red-500/25 transition-all hover:bg-[#b81d23] hover:shadow-xl"
                 >
                   Generate Quick RFQ <ArrowRight className="h-4 w-4" />

@@ -77,7 +77,7 @@ const PRODUCTS_DATA = [
       "Smart Features",
     ],
     ctaText: "Explore E-Kart",
-    ctaLink: "/calculator",
+    ctaLink: "/contact",
   },
   {
     id: "compact-3w",
@@ -91,7 +91,7 @@ const PRODUCTS_DATA = [
       "Multiple Configurations",
     ],
     ctaText: "View Details",
-    ctaLink: "/calculator",
+    ctaLink: "/contact",
   },
   {
     id: "restaurant-wheels",
@@ -105,7 +105,7 @@ const PRODUCTS_DATA = [
       "Perfect for Events & Streets",
     ],
     ctaText: "Explore Restaurant E-Kart",
-    ctaLink: "/calculator",
+    ctaLink: "/contact",
   },
   {
     id: "on2cook-device",
@@ -128,7 +128,7 @@ const SOLUTIONS_DATA = [
     icon: Store,
     title: "Smart Food Vending",
     description: "Complete solution for street food, kiosks and mobile businesses.",
-    link: "/calculator",
+    link: "/contact",
   },
   {
     icon: MapPin,
@@ -140,7 +140,7 @@ const SOLUTIONS_DATA = [
     icon: LineChart,
     title: "POS & Analytics",
     description: "Smart billing, sales tracking and business insights.",
-    link: "/calculator",
+    link: "/contact",
   },
   {
     icon: ShieldCheck,
@@ -152,7 +152,7 @@ const SOLUTIONS_DATA = [
     icon: Settings,
     title: "Customized E-Kart Solutions",
     description: "Tailor-made e-karts for your unique business requirements.",
-    link: "/calculator",
+    link: "/contact",
   },
 ];
 
@@ -267,7 +267,7 @@ function EKartPage() {
               {/* Action Buttons Row */}
               <div className="mt-8 flex flex-wrap items-center gap-3.5">
                 <Link
-                  to="/calculator"
+                  to="/contact"
                   className="group inline-flex items-center justify-center gap-2.5 rounded-full bg-gradient-to-r from-[#D9232A] to-[#b81d23] px-7 py-3.5 text-sm font-bold text-white shadow-xl shadow-[#D9232A]/25 transition-all duration-300 hover:shadow-2xl hover:shadow-[#D9232A]/35 hover:-translate-y-0.5 active:scale-[0.98]"
                 >
                   <span>Request a Quote</span>
@@ -800,7 +800,7 @@ function EKartPage() {
 
             <div className="flex flex-wrap items-center gap-4">
               <Link
-                to="/calculator"
+                to="/contact"
                 className="inline-flex items-center justify-center gap-2 rounded-full bg-[#D9232A] px-7 py-3 text-sm font-bold text-white shadow-md shadow-[#D9232A]/20 transition-all hover:bg-[#b81d23]"
               >
                 Generate Quick RFQ

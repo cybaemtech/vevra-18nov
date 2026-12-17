@@ -175,7 +175,7 @@ export function CorrugatedProductPage() {
               {/* Action Buttons */}
               <div className="mt-8 flex flex-wrap items-center gap-4">
                 <Link
-                  to="/calculator"
+                  to="/contact"
                   className="rounded-full bg-brand px-7 sm:px-8 py-3.5 text-xs sm:text-sm font-black uppercase tracking-[0.14em] text-white shadow-lg shadow-brand/25 transition-all duration-300 hover:bg-brand-dark hover:scale-105 inline-flex items-center gap-2.5"
                 >
                   <span>GENERATE QUICK RFQ</span>
@@ -465,7 +465,7 @@ export function CorrugatedProductPage() {
 
             <div className="relative flex flex-wrap items-center gap-4 shrink-0 z-10">
               <Link
-                to="/calculator"
+                to="/contact"
                 className="rounded-full bg-brand px-7 sm:px-8 py-3.5 text-xs sm:text-sm font-black uppercase tracking-[0.14em] text-white shadow-lg shadow-brand/25 transition-all duration-300 hover:bg-brand-dark hover:scale-105 inline-flex items-center gap-2"
               >
                 <span>Generate Quick RFQ</span>

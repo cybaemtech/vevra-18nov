@@ -546,7 +546,7 @@ function InternalRFQResultsPage() {
               There are no submitted RFQs logged yet. Submit a new packaging RFQ to evaluate all 9 equipment and 6 orientation packaging configurations.
             </p>
             <Link
-              to="/calculator"
+              to="/contact"
               className="inline-flex items-center gap-2 rounded-lg bg-red-600 hover:bg-red-700 px-5 py-2.5 text-xs font-bold text-white shadow-sm transition"
             >
               + Create First RFQ

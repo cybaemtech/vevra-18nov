@@ -755,7 +755,7 @@ export function SustainablePackagingServicePage() {
               {/* Action Buttons */}
               <div className="mt-8 flex flex-wrap items-center gap-4">
                 <Link
-                  to="/calculator"
+                  to="/contact"
                   className="rounded-full bg-brand px-7 sm:px-8 py-3.5 text-xs sm:text-sm font-black uppercase tracking-[0.14em] text-white shadow-lg shadow-brand/25 transition-all duration-300 hover:bg-brand-dark hover:scale-105 inline-flex items-center gap-2.5"
                 >
                   <span>Generate Quick RFQ</span>
@@ -876,7 +876,7 @@ export function SustainablePackagingServicePage() {
           </p>
           <div className="mt-6 flex flex-wrap justify-center gap-3.5">
             <Link
-              to="/calculator"
+              to="/contact"
               className="inline-flex items-center gap-2 px-7 py-3 rounded-full bg-[#dc2626] text-white font-bold text-xs sm:text-sm hover:bg-[#b91c1c] transition-all shadow-md shadow-red-500/20"
             >
               <span>GENERATE QUICK RFQ</span>

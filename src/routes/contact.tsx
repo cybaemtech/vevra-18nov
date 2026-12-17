@@ -380,7 +380,7 @@ function ContactPage() {
                   Size carton, select transit mode &amp; quote.
                 </p>
                 <Link
-                  to="/calculator"
+                  to="/contact"
                   className="mt-2.5 inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-rose-300 hover:text-white transition-colors"
                 >
                   <span>Launch Tool</span>
