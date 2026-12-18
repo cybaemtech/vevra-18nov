@@ -44,6 +44,7 @@ import vehicleRestaurantImg from "@/assets/Event&Celebration/Vehicle-restrorant.
 import poojaOfficeImg from "@/assets/Event&Celebration/poojaatoffice.png";
 import teamImg from "@/assets/Event&Celebration/team.png";
 import officeCollabImg from "@/assets/VEVRA_Office_Professional_Images/06_everyday_collaboration.png";
+import customerVisitEatonImg from "@/assets/meet.jpeg";
 
 // Culture Section Images from Reference Design
 import cultureIndoorGamesImg from "@/assets/Event&Celebration/culture_indoor_games.png";
@@ -148,6 +149,13 @@ const GALLERY_ITEMS = [
     title: "Electric Restaurant on Wheels & Fleet Showcase",
     location: "Exhibition Center, India",
     image: vehicleRestaurantImg,
+  },
+  {
+    id: 7,
+    category: "Customer Visit",
+    title: "Customer Visit - Eaton Pune",
+    location: "Eaton, Pune",
+    image: customerVisitEatonImg,
   },
 ];
 
@@ -1264,7 +1272,7 @@ function LifeAtVevraPage() {
               <ChevronLeft className="h-5 w-5" />
             </button>
 
-            <div className="grid flex-1 grid-cols-3 gap-2.5 sm:grid-cols-6">
+            <div className="grid flex-1 grid-cols-3 gap-2.5 sm:grid-cols-7">
               {GALLERY_ITEMS.map((item, idx) => {
                 const isSelected = idx === activeGalleryIdx;
                 return (
@@ -1946,7 +1954,7 @@ function LifeAtVevraPage() {
               <ChevronLeft className="h-5 w-5" />
             </button>
 
-            <div className="grid flex-1 grid-cols-3 gap-2.5 sm:grid-cols-6">
+            <div className="grid flex-1 grid-cols-3 gap-2.5 sm:grid-cols-7">
               {EMPLOYEE_VALUE_ITEMS.map((item, idx) => {
                 const isSelected = idx === activeEmployeeIdx;
                 return (
