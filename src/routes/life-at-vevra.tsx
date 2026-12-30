@@ -53,6 +53,7 @@ import cultureFestiveMomentsImg from "@/assets/Event&Celebration/culture_festive
 import cultureFunReelsImg from "@/assets/Event&Celebration/culture_fun_reels.png";
 
 // Office Culture Celebration & Pooja Photos from assets/culture-game (Celebrations First)
+import christmasCelebrationImg from "@/assets/culture-game/Christmas_celebration.jpeg";
 import celebrationAtVevraImg from "@/assets/culture-game/Celebration-at-vevra.jfif";
 import celebrationWithTeamImg from "@/assets/culture-game/celebration-with-team.jfif";
 import celebrationAtPointImg from "@/assets/culture-game/celebration-at-point.jpg";
@@ -70,6 +71,7 @@ import poojaOfMachinesImg from "@/assets/culture-game/pooja-of-machines.jpg";
 import poojaImg from "@/assets/culture-game/pooja.jpg";
 
 // Culture Section Videos from assets/culture-game (Ganpati videos first as requested)
+import christmasPartyVideo from "@/assets/culture-game/Christmas_Party.mp4";
 import ganpatiCelebrationVideo from "@/assets/culture-game/Ganpati-celebration-video.mp4";
 import ganpatiVisarjanVideo from "@/assets/culture-game/ganpati-visargan-video.mp4";
 import gamesFunVideo from "@/assets/culture-game/Games-fun.mp4";
@@ -426,6 +428,15 @@ const OFFICE_CULTURE_HIGHLIGHTS = [
 // Office Culture Celebration & Pooja Photos (Celebration images first as requested)
 const OFFICE_CULTURE_PHOTOS = [
   {
+    id: "christmas-celebration",
+    title: "Christmas Celebration",
+    subtitle: "Festive cheer, joy & holiday moments with the VEVRA team.",
+    image: christmasCelebrationImg,
+    tag: "CHRISTMAS",
+    alt: "Christmas celebration at VEVRA",
+    icon: Sparkles,
+  },
+  {
     id: "celebration-at-vevra",
     title: "Celebration at Vevra",
     subtitle: "Joyous celebrations & company milestone moments.",
@@ -635,6 +646,15 @@ function CulturePhotoCard({
 
 // Office Culture Interactive Video Cards (Ganpati celebration & visarjan videos first as requested)
 const CULTURE_PHOTO_CARDS = [
+  {
+    id: "christmas-party-video",
+    title: "Christmas Party",
+    subtitle: "Holiday celebrations, laughter & festive team moments.",
+    video: christmasPartyVideo,
+    tag: "CHRISTMAS PARTY",
+    alt: "VEVRA Christmas party video with team",
+    icon: PartyPopper,
+  },
   {
     id: "ganpati-celebration-video",
     title: "Ganpati Celebration Video",
